@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:layoutDirection="rtl"
+    android:textDirection="rtl">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layoutDirection="rtl"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:textDirection="rtl">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:layoutDirection="rtl"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:textDirection="rtl">
+
+            <TextView
+                android:id="@+id/text_form_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="start"
+                android:text="@string/add_task"
+                android:textColor="@color/text_main"
+                android:textDirection="rtl"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="start"
+                android:text="@string/title_hint"
+                android:textColor="@color/text_secondary"
+                android:textDirection="rtl"
+                android:textSize="13sp" />
+
+            <EditText
+                android:id="@+id/title_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_input"
+                android:gravity="center_vertical|start"
+                android:hint="@string/title_hint"
+                android:inputType="textCapSentences"
+                android:singleLine="true"
+                android:textColor="@color/text_main"
+                android:textColorHint="@color/text_secondary"
+                android:textDirection="rtl"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="start"
+                android:text="@string/course_hint"
+                android:textColor="@color/text_secondary"
+                android:textDirection="rtl"
+                android:textSize="13sp" />
+
+            <EditText
+                android:id="@+id/course_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_input"
+                android:gravity="center_vertical|start"
+                android:hint="@string/course_hint"
+                android:inputType="textCapWords"
+                android:singleLine="true"
+                android:textColor="@color/text_main"
+                android:textColorHint="@color/text_secondary"
+                android:textDirection="rtl"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="start"
+                android:text="@string/details_hint"
+                android:textColor="@color/text_secondary"
+                android:textDirection="rtl"
+                android:textSize="13sp" />
+
+            <EditText
+                android:id="@+id/details_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="104dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_input"
+                android:gravity="top|start"
+                android:hint="@string/details_hint"
+                android:inputType="textMultiLine|textCapSentences"
+                android:maxLines="4"
+                android:textColor="@color/text_main"
+                android:textColorHint="@color/text_secondary"
+                android:textDirection="rtl"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="start"
+                android:text="@string/due_date"
+                android:textColor="@color/text_secondary"
+                android:textDirection="rtl"
+                android:textSize="13sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center_vertical"
+                android:layoutDirection="rtl"
+                android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/choose_date_button"
+                    style="?attr/materialButtonOutlinedStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="52dp"
+                    android:layout_marginEnd="10dp"
+                    android:text="@string/choose_date"
+                    android:textAllCaps="false"
+                    app:icon="@drawable/ic_calendar_24"
+                    app:iconTint="@color/primary" />
+
+                <TextView
+                    android:id="@+id/due_date_text"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_input"
+                    android:gravity="center_vertical|start"
+                    android:textColor="@color/text_main"
+                    android:textDirection="ltr"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="start"
+                android:text="@string/priority"
+                android:textColor="@color/text_secondary"
+                android:textDirection="rtl"
+                android:textSize="13sp" />
+
+            <Spinner
+                android:id="@+id/priority_spinner"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_input"
+                android:layoutDirection="rtl"
+                android:textDirection="rtl" />
+
+            <CheckBox
+                android:id="@+id/completed_checkbox"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:buttonTint="@color/primary"
+                android:gravity="center_vertical|start"
+                android:layoutDirection="rtl"
+                android:text="@string/is_completed"
+                android:textColor="@color/text_main"
+                android:textDirection="rtl"
+                android:textSize="15sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/save_task_button"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="14dp"
+                android:text="@string/save"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                app:backgroundTint="@color/primary"
+                app:cornerRadius="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/cancel_task_button"
+                style="?attr/materialButtonOutlinedStyle"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/cancel"
+                android:textAllCaps="false"
+                app:cornerRadius="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

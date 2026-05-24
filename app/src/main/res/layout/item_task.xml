@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:layoutDirection="rtl"
+    android:textDirection="rtl"
+    app:cardBackgroundColor="@color/surface"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="1dp"
+    app:strokeColor="@color/border"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layoutDirection="rtl"
+        android:orientation="vertical"
+        android:padding="14dp"
+        android:textDirection="rtl">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/task_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="start"
+                android:textColor="@color/text_main"
+                android:textDirection="rtl"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                tools:text="عنوان المهمة" />
+
+            <CheckBox
+                android:id="@+id/task_completed_checkbox"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:button="@drawable/checkbox_done_selector"
+                android:contentDescription="@string/mark_done" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/task_course"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="start"
+            android:textColor="@color/primary"
+            android:textDirection="rtl"
+            android:textSize="14sp"
+            tools:text="اسم المساق" />
+
+        <TextView
+            android:id="@+id/task_details"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="start"
+            android:textColor="@color/text_secondary"
+            android:textDirection="rtl"
+            android:textSize="14sp"
+            tools:text="تفاصيل قصيرة" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical"
+            android:layoutDirection="rtl"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/task_priority"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minWidth="72dp"
+                android:gravity="center"
+                android:textColor="@color/text_main"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                tools:background="@drawable/bg_chip_high"
+                tools:text="عالية" />
+
+            <TextView
+                android:id="@+id/task_due_date"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:drawableStart="@drawable/ic_calendar_24"
+                android:drawablePadding="4dp"
+                android:gravity="center_vertical|start"
+                android:textColor="@color/text_secondary"
+                android:textDirection="ltr"
+                android:textSize="13sp"
+                tools:text="2026-05-21" />
+
+            <ImageButton
+                android:id="@+id/edit_task_button"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/edit"
+                android:src="@drawable/ic_edit_24" />
+
+            <ImageButton
+                android:id="@+id/delete_task_button"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/delete"
+                android:src="@drawable/ic_delete_24" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

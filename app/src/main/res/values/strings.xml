@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">مهامي الدراسية</string>
+    <string name="tasks">المهام</string>
+    <string name="add_task">إضافة مهمة</string>
+    <string name="edit_task">تعديل مهمة</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="edit">تعديل</string>
+    <string name="mark_done">تحديد كمكتملة</string>
+    <string name="search_hint">ابحث بالعنوان أو المساق</string>
+    <string name="all">الكل</string>
+    <string name="active">قيد التنفيذ</string>
+    <string name="completed">مكتملة</string>
+    <string name="empty_title">لا توجد مهام هنا</string>
+    <string name="empty_subtitle">ابدأ بإضافة مهمة جديدة من زر الإضافة</string>
+    <string name="title_hint">عنوان المهمة</string>
+    <string name="course_hint">اسم المساق</string>
+    <string name="details_hint">تفاصيل قصيرة</string>
+    <string name="due_date">تاريخ التسليم</string>
+    <string name="choose_date">اختيار التاريخ</string>
+    <string name="priority">الأولوية</string>
+    <string name="is_completed">المهمة مكتملة</string>
+    <string name="title_required">اكتب عنوان المهمة</string>
+    <string name="saved_successfully">تم حفظ المهمة</string>
+    <string name="deleted">تم حذف المهمة</string>
+    <string name="undo">تراجع</string>
+    <string-array name="priority_labels">
+        <item>منخفضة</item>
+        <item>متوسطة</item>
+        <item>عالية</item>
+    </string-array>
+</resources>
